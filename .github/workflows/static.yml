@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <title>Resep Ayam Betutu oleh Xer</title>
+  </head>
+  <body>
+    <h1 style="text-align: center;">Resep Ayam Betutu Khas Bali</h1>
+    <p style="text-align: justify;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Ayam Betutu adalah makanan tradisional khas Bali berupa ayam utuh yang dibumbui rempah-rempah khas Bali (bumbu base genep) dan dibungkus daun pisang atau pinang, lalu dimasak perlahan dengan cara dikukus, dipanggang, atau dibakar dalam api sekam untuk menghasilkan daging yang empuk, gurih, dan beraroma khas.</p>
+    <figure>
+    <img src="https://cdn.freecodecamp.org/curriculum/labs/recipe.jpg" alt="Uhhhh Sedapnyooo!!" fetchpriority="high" width="450" height="400">
+    <figcaption style="text-align: center;"><em><strong>Uhhhh Sedapnyoo Mantapnyoo WKWKWK!!!!</em></strong></figcaption>
+    </figure>
+    <h2>Ingredients</h2>
+      <ul>
+        <li><strong>1 Ekor</strong> (Potong 10) Ayam Kampung</li>
+        <li><strong>1 Buah</strong> Jeruk Nipis</li>
+        <li><strong>15 Siung</strong> Bawang Merah</li>
+        <li><strong>5 Siung</strong> Bawang Putih</li>
+        <li><strong>5 Butir</strong> Kemiri Sangrai</li>
+        <li><strong>5 Buah</strong> Cabe Merah</li>
+        <li><strong>1 Ruas</strong> Kunyit Sangrai</li>
+        <li><strong>1 Ruas</strong> Jahe</li>
+        <li><strong>1/2 Sdt</strong> Terasi</li>
+        <li><strong>2 Batang</strong> Sereh</li>
+        <li><strong>2 Lembar</strong> Daun Salam</li>
+        <li><strong>1 Ruas</strong> Laos</li>
+        <li><strong>1 Sdt</strong> Garam</li>
+        <li><strong>1/2 Sdt</strong> Gula</li>
+        <li><strong>200 ml</strong> Air</li>
+      </ul>
+    <h2>Instructions</h2>
+      <ol>
+        <li>Cuci ayam, lumuri jeruk nipis, diamkan 15 menit, bilas kembali.</li>
+        <li>Haluskan bawang, kemiri, cabe, kunyit, jahe, terasi.</li>
+        <li>Tumis bumbu halus hingga harum, masukkan sereh, daun salam, laos.</li>
+        <li>Tambahkan air, masukkan ayam, beri garam dan gula.</li>
+        <li>Ungkep ayam hingga bumbu meresap dan ayam matang.</li>
+        </ol>
+  </body>
+    <figure>
+    <img src="https://cdn.yummy.co.id/content-images/images/20200514/Ipb84oGfSPAwMN3BmoKlGIIl7ko8mRuJ-31353839333936333538d41d8cd98f00b204e9800998ecf8427e.jpg?x-oss-process=image/resize,w_388,h_388,m_fixed,x-oss-process=image/format,webp" alt="Uhhhh Sedapnyooo!!" style="img-align: center;" fetchpriority="high" width="450" height="400">
+    <figcaption style="text-align: center;"><em><strong>Nih Contoh Ayam Betutunya!</em></strong></figcaption>
+    </figure>
+</html>
